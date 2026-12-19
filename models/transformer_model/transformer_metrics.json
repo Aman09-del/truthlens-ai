@@ -1,0 +1,14 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "max_length": 256,
+  "epochs": 2,
+  "total_articles": 39095,
+  "train_size": 28148,
+  "val_size": 3128,
+  "test_size": 7819,
+  "accuracy": 0.9983,
+  "precision": 0.9981,
+  "recall": 0.9988,
+  "f1_score": 0.9985,
+  "roc_auc": 1.0
+}
